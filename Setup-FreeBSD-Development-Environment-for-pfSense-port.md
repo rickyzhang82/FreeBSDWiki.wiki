@@ -67,6 +67,9 @@ pkg install -y unbound
 pkg install -y screen
 pkg install -y the_silver_searcher
 pkg install -y htop
+pkg install -y tmux
+pkg install -y qemu-user-static
+pkg install -y subversion
 ```
 
 # Get FreeBSD port
@@ -96,5 +99,5 @@ make
 cd /home/Ricky/repo/github/pfsense/FreeBSD-ports/security/barnyard2
 make
 ```
-
+This will build Barnyard2 and its dependencies. But you need to answer so many settings dialog.
 
